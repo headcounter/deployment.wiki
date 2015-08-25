@@ -37,6 +37,7 @@ So for current users of the service, this essentially means that directly after 
  * Web clients ([Groupchat](https://jabber.headcounter.org/chat/), [Javascript Client](https://jabber.headcounter.org/jwchat/) and [Java Client (Applet)](https://jabber.headcounter.org/java/))
  * Transports (ICQ, IRC and MSN)
  * Old XMPP clients with weak cryptographic ciphers (so be sure to update your client as soon as possible)
+ * MUC chatlogs
 
 Of course, the goal is to bring them back as fast and wherever possible.
 
