@@ -31,7 +31,7 @@ We'll be switching to [MongooseIM][], which is an XMPP server implementation for
 
 Apart from that, it also addresses almost all of the mentioned problems, except that it's [lacking Pubsub support][^6], but our current situation is that we don't have Pubsub running anyway.
 
-Also, we're going to migrate the transports to [Spectrum 2][], which should give us better support for ICQ and even more transports to service, for example, Facebook, Skype, Twitter, and more.
+Also, we're going to migrate the transports to [Spectrum 2][], which should give us better support for ICQ and even more transports to offer, for example, Facebook, Skype, Twitter, and more.
 
 [^1]: http://web.jabber.ccc.de/?p=532
 [^2]: https://support.process-one.net/browse/EJAB-1340
