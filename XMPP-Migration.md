@@ -7,7 +7,7 @@ deployment with a [different XMPP server software][MongooseIM].
 Right now, the network is running on a single server, which is is still running
 on Debian Squeeze LTS and the whole configuration is a big mess.
 
-So on [August the 28th in 2013][^1], I've started to write on a new deployment
+So on [August the 28th in 2013][^7], I've started to write on a new deployment
 of the Headcounter network using [NixOps][], but doing this in my free time
 usually didn't give me that much time to work on it as I want to.
 
@@ -39,6 +39,7 @@ Also, we're going to migrate the transports to [Spectrum 2][], which should give
 [^4]: http://mail.jabber.org/pipermail/operators/2013-February/001571.html
 [^5]: https://en.wikipedia.org/wiki/Windows_Live_Messenger#Discontinuation
 [^6]: /esl/MongooseIM/issues/317
+[^7]: /headcounter/deployment/commit/c77973b35bc5f4fc896335db3b8c5ac0e7d90949
 
 [XEP-0280]: http://xmpp.org/extensions/xep-0280.html
 [XEP-0198]: http://xmpp.org/extensions/xep-0198.html
