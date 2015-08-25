@@ -41,6 +41,10 @@ So for current users of the service, this essentially means that directly after 
 
 Of course, the goal is to bring them back as fast and wherever possible.
 
+# Schedule
+
+Switching the server will be done at [midnight (UTC) between August 31th and September 1st](http://www.timeanddate.com/countdown/launch?iso=20150901T00&p0=1440&msg=Headcounter+XMPP+server+switch&font=slab&csz=1). Please note that it's UTC, so [your timezone may differ](http://www.timeanddate.com/worldclock/fixedtime.html?msg=Headcounter+XMPP+server+switch&iso=20150901T00&p1=1440).
+
 [^1]: http://web.jabber.ccc.de/?p=532
 [^2]: https://support.process-one.net/browse/EJAB-1340
 [^3]: /processone/ejabberd/pull/363
