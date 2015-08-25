@@ -38,8 +38,6 @@ We use the [XMPP Migration milestone](/headcounter/deployment/milestones/XMPP Mi
 So for current users of the service, this essentially means that after the server switch the following services will not be available (yet):
 
  * Web clients ([Groupchat](https://jabber.headcounter.org/chat/), [Javascript Client](https://jabber.headcounter.org/jwchat/) and [Java Client (Applet)](https://jabber.headcounter.org/java/)]
-			<li><a href="jwchat/">[</a></li>
-			<li><a href="java/">Java Client (Applet)</a></li>
  * Transports (ICQ, IRC and MSN)
 
 [^1]: http://web.jabber.ccc.de/?p=532
