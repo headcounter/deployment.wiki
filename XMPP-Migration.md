@@ -1,6 +1,6 @@
-We're going to move to a new deployment with a [different XMPP server software][MongooseIM] and new operating systems ([NixOS](https://nixos.org/nixos/)), deployed using [NixOps][] instead of manually editing configuration files.
+We're going to move to a new deployment with a [different XMPP server software][MongooseIM] also switching to ([NixOS](https://nixos.org/nixos/)) instead of [Debian GNU/Linux](https://www.debian.org/), we're also going to deploy using [NixOps][] instead of manually editing configuration files.
 
-Right now the network is running on a single server, which is is still running on Debian Squeeze LTS and the whole configuration is a big mess.
+Right now the old network is running on a single server with 4 virtual hosts (`headcounter.org`, `aszlig.net`, `noicq.org` and `no-icq.org`). It is still running on [Debian Squeeze LTS](https://wiki.debian.org/LTS) and the configuration is a big mess and hard to maintain.
 
 Switching to [NixOps][] has the advantage, that the deployment is reproducible and allows for better participation and transparency. Everyone can contribute and review the code using [this very repository](/headcounter/deployment).
 
