@@ -8,7 +8,7 @@ Switching to [NixOps][] has the advantage, that the deployment is reproducible a
 
 With the current configuration, a whole bunch of problems arose which make it urgent to switch to the new deployment:
 
- * IPv6 problems, we're still using a [SixXS](https://www.sixxs.net/) tunnel and no native IPv6. Having only one IPv6 address, this leads to wrong certificates being used for `aszlig.net`, `noicq.org` and `no-icq.org`.
+ * IPv6 problems, we were using a [SixXS](https://www.sixxs.net/) tunnel (disabled on 2015-08-25) and no native IPv6. Having only one IPv6 address, this has lead to wrong certificates being used for `aszlig.net`, `noicq.org` and `no-icq.org`.
  * Cryptographic ciphers are too weak and there is no support for elliptic curve cryptography. There are already XMPP servers which enforce elliptic curves, one example being [jabber.ccc.de][^1], which hosts quite a lot of accounts out there.
  * Pubsub service is currently down, because of a critical [bug][^2] (which [reappeared][^3] in 2.10.0) that affects user's privacy as it may reveal other user's JIDs in error messages.
  * Registrations are currently deactivated because of a spam incident targetting Google on [February 2013][^4]. All of the spam accounts since then have been deleted.
