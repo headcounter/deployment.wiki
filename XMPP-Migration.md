@@ -7,10 +7,6 @@ deployment with a [different XMPP server software][MongooseIM].
 Right now the network is running on a single server, which is is still running
 on Debian Squeeze LTS and the whole configuration is a big mess.
 
-So on [August the 28th in 2013][^7], I started work on a new deployment
-of the Headcounter network using [NixOps][], but doing this in my free time
-usually meant I didn't have as much time to work on it as I would have liked.
-
 # Current Problems
 
 In the meantime, a whole bunch of problems arose which make it urgent to switch to the new deployment:
