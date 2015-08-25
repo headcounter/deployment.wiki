@@ -29,6 +29,19 @@ Apart from that, it also addresses almost all of the mentioned problems, except 
 
 Also, we're going to migrate the transports to [Spectrum 2][], which should give us better support for ICQ and even more transports to offer, for example, Facebook, Skype, Twitter, and more.
 
+# Migration process
+
+At first, we're going to migrate the XMPP server itself and we're (re-)adding more features on the go. We already have switched DNS to be served via our new infrastructure (in [8d5b5cf][]) and now the only blocking issue is [#4](/headcounter/deployment/issues/4).
+
+We use the [XMPP Migration milestone](/headcounter/deployment/milestones/XMPP Migration) to track further development from after the XMPP server switch. Feel free to participate in discussion and to report new issues or ideas.
+
+So for current users of the service, this essentially means that after the server switch the following services will not be available (yet):
+
+ * Web clients ([Groupchat](https://jabber.headcounter.org/chat/), [Javascript Client](https://jabber.headcounter.org/jwchat/) and [Java Client (Applet)](https://jabber.headcounter.org/java/)]
+			<li><a href="jwchat/">[</a></li>
+			<li><a href="java/">Java Client (Applet)</a></li>
+ * Transports (ICQ, IRC and MSN)
+
 [^1]: http://web.jabber.ccc.de/?p=532
 [^2]: https://support.process-one.net/browse/EJAB-1340
 [^3]: /processone/ejabberd/pull/363
@@ -44,3 +57,5 @@ Also, we're going to migrate the transports to [Spectrum 2][], which should give
 [ejabberd]: https://www.ejabberd.im/
 [MongooseIM]: https://www.erlang-solutions.com/products/mongooseim-massively-scalable-ejabberd-platform
 [Spectrum 2]: http://spectrum.im/
+
+[8d5b5cf]: /headcounter/deployment/commit/8d5b5cf1779692b757efed70d0c801fc20f2f43b
