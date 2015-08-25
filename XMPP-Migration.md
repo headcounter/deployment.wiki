@@ -17,7 +17,7 @@ In the meantime, a whole bunch of problems arouse, which makes it urgent to swit
 
  * IPv6 problems, we're still using a SixXS tunnel and no native IPv6. Having only one IPv6 address, this leads to wrong certificates being used for `aszlig.net`, `noicq.org` and `no-icq.org`.
  * Cryptographic ciphers are too weak and there is no support for elliptic curve cryptography. There are already XMPP servers which enforce elliptic curves, one example being [jabber.ccc.de][^1], which hosts quite a lot of accounts out there.
- * Pubsub service is currently down, because of a critical [bug][^2] (which [reappeared][^3] in 2.10.0) that affects user's privacy as may reveal other user's JIDs in error messages.
+ * Pubsub service is currently down, because of a critical [bug][^2] (which [reappeared][^3] in 2.10.0) that affects user's privacy as it may reveal other user's JIDs in error messages.
  * Registrations are currently deactivated because of a spam incident targetting Google on [February 2013][^4]. All of the spam accounts since then have been deleted.
  * MSN transport is still running even though the service has been [discontinued][^5]. As far as I've checked it's still working but doesn't allow for new users.
  * ICQ transport is still very old and uses an older OSCAR protocol version that doesn't have transport encryption.
