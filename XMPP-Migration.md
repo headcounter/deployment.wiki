@@ -39,6 +39,7 @@ So for current users of the service, this essentially means that after the serve
 
  * Web clients ([Groupchat](https://jabber.headcounter.org/chat/), [Javascript Client](https://jabber.headcounter.org/jwchat/) and [Java Client (Applet)](https://jabber.headcounter.org/java/))
  * Transports (ICQ, IRC and MSN)
+ * Old XMPP clients with weak cryptographic ciphers (so be sure to update your client as soon as possible).
 
 [^1]: http://web.jabber.ccc.de/?p=532
 [^2]: https://support.process-one.net/browse/EJAB-1340
