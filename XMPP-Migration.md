@@ -1,15 +1,12 @@
-First off, I want to apologize for the recent interruptions in the XMPP service
-and a few connectivity problems we had quite recently.
+We're going to move to a new deployment with a [different XMPP server software][MongooseIM] and new operating systems ([NixOS](https://nixos.org/nixos/)), deployed using [NixOps][] instead of manually editing configuration files.
 
-As mentioned in the previous announcement a few days ago, we're going to move to a new
-deployment with a [different XMPP server software][MongooseIM].
+Right now the network is running on a single server, which is is still running on Debian Squeeze LTS and the whole configuration is a big mess.
 
-Right now the network is running on a single server, which is is still running
-on Debian Squeeze LTS and the whole configuration is a big mess.
+Switching to [NixOps][] has the advantage, that the deployment is reproducible and allows for better participation and transparency. Everyone can contribute and review the code using [this very repository](/headcounter/deployment).
 
 # Current Problems
 
-In the meantime, a whole bunch of problems arose which make it urgent to switch to the new deployment:
+With the current configuration, a whole bunch of problems arose which make it urgent to switch to the new deployment:
 
  * IPv6 problems, we're still using a [SixXS](https://www.sixxs.net/) tunnel and no native IPv6. Having only one IPv6 address, this leads to wrong certificates being used for `aszlig.net`, `noicq.org` and `no-icq.org`.
  * Cryptographic ciphers are too weak and there is no support for elliptic curve cryptography. There are already XMPP servers which enforce elliptic curves, one example being [jabber.ccc.de][^1], which hosts quite a lot of accounts out there.
