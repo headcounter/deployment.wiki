@@ -32,11 +32,13 @@ At first, we're going to migrate the XMPP server itself and we're (re-)adding mo
 
 We use the [XMPP Migration milestone](/headcounter/deployment/milestones/XMPP Migration) to track further development from after the XMPP server switch. Feel free to participate in discussion and to report new issues or ideas.
 
-So for current users of the service, this essentially means that after the server switch the following services will not be available (yet):
+So for current users of the service, this essentially means that directly after the XMPP server switch the following services will not be available (yet):
 
  * Web clients ([Groupchat](https://jabber.headcounter.org/chat/), [Javascript Client](https://jabber.headcounter.org/jwchat/) and [Java Client (Applet)](https://jabber.headcounter.org/java/))
  * Transports (ICQ, IRC and MSN)
  * Old XMPP clients with weak cryptographic ciphers (so be sure to update your client as soon as possible)
+
+Of course, the goal is to bring them back as fast and wherever possible.
 
 [^1]: http://web.jabber.ccc.de/?p=532
 [^2]: https://support.process-one.net/browse/EJAB-1340
