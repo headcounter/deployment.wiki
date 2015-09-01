@@ -30,7 +30,7 @@ Also, we're going to migrate the transports to [Spectrum 2][], which should give
 
 At first, we're going to migrate the XMPP server itself and we're (re-)adding more features on the go. We already switched DNS to be served via our new infrastructure (in [8d5b5cf][]) and now the only blocking issue is [#4](/headcounter/deployment/issues/4).
 
-We'll use the [XMPP Migration milestone](/headcounter/deployment/milestones/XMPP Migration) to track further development after the XMPP server switch commenced. Feel free to participate in discussion and to report new issues or ideas.
+We'll use the [XMPP Migration milestone][milestone] to track further development after the XMPP server switch commenced. Feel free to participate in discussion and to report new issues or ideas.
 
 So, for current users of the service this essentially means that directly after the XMPP server switch the following services will not be available (yet):
 
@@ -43,7 +43,17 @@ Of course, the goal is to bring them back as fast and wherever possible.
 
 # Schedule
 
-Switching the server will be done at [midnight (UTC) between August 31st and September 1st](http://www.timeanddate.com/countdown/launch?iso=20150901T00&p0=1440&msg=Headcounter+XMPP+server+switch&font=slab&csz=1). Please note that it's UTC, so [your timezone may differ](http://www.timeanddate.com/worldclock/fixedtime.html?msg=Headcounter+XMPP+server+switch&iso=20150901T00&p1=1440).
+**Switching the server software has been done with a _downtime of 6 hours, 44 minutes and 40 seconds_ on September the 1st from 00:00:47 UTC to 06:45:27 UTC.**
+
+A few problems showed up during the deployment, which were the reasons why it took so long. These problems are tracked in the issue tracker under the [XMPP Migration milestone][milestone].
+
+Apart from these rather minor issues, the biggest time killer was me trying to convert the users from the old database to the new one. Originally I wanted to use the [PIEFXIS][XEP-0227] module from [ejabberd][], but porting it to [MongooseIM][] would have taken longer than the available time frame and wouldn't export all the data (for example no MUC configurations).
+
+So I ended up writing a [quick & dirty conversion tool for the database dump](https://gist.github.com/aszlig/e05b15e2aac2b33fb781), which in the end did the job.
+
+Apologies for the long downtime to everyone using the service.
+
+Feel free to write comments and suggestions to the [milestone][] and if possible report other problems that might arise in the next few days and weeks.
 
 [^1]: http://web.jabber.ccc.de/?p=532
 [^2]: https://support.process-one.net/browse/EJAB-1340
@@ -54,6 +64,7 @@ Switching the server will be done at [midnight (UTC) between August 31st and Sep
 [^7]: /headcounter/deployment/commit/c77973b35bc5f4fc896335db3b8c5ac0e7d90949
 
 [XEP-0280]: http://xmpp.org/extensions/xep-0280.html
+[XEP-0227]: http://xmpp.org/extensions/xep-0227.html
 [XEP-0198]: http://xmpp.org/extensions/xep-0198.html
 
 [NixOps]: http://nixos.org/nixops/
@@ -62,3 +73,4 @@ Switching the server will be done at [midnight (UTC) between August 31st and Sep
 [Spectrum 2]: http://spectrum.im/
 
 [8d5b5cf]: /headcounter/deployment/commit/8d5b5cf1779692b757efed70d0c801fc20f2f43b
+[milestone]: /headcounter/deployment/milestones/XMPP%20Migration
