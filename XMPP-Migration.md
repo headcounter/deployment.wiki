@@ -18,7 +18,19 @@ Right now the old network is running on a single server with 4 virtual hosts (`h
 
 Switching to [NixOps][] has the advantage that the deployment is reproducible and allows for better participation and transparency. Everyone can contribute and review the code using [this very repository](/headcounter/deployment).
 
-# Current Problems
+# Post-switch Problems
+
+With the current configuration the following problems are still around (but should be resolved eventually).
+
+ * Pubsub service is currently down because of a critical [bug][^2] (which [reappeared][^3] in 2.10.0) that affects user's privacy as it may reveal other user's JIDs in error messages.
+
+ * Registrations are currently deactivated because of a spam incident targeting Google on [February 2013][^4]. All of the spam accounts since then have been deleted.
+
+ * SSL certificates for `aszlig.net`, `noicq.org` and `no-icq.org` are still using 1024bit CA root certificates and need to be updated in par with the already updated `headcounter.org` certificate.
+
+ * ICQ transport move to Spectrum
+
+# Pre-switch Problems
 
 With the previous configuration, a whole bunch of problems eventually arose which made the switch to the new deployment an urgent matter:
 
