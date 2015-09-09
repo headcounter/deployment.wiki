@@ -1,3 +1,17 @@
+# Schedule
+
+**Switching the server software has been done with a _downtime of 6 hours, 44 minutes and 40 seconds_ on September the 1st from 00:00:47 UTC to 06:45:27 UTC.**
+
+A few problems showed up during the deployment, which were the reasons why it took so long. These problems are tracked in the issue tracker under the [XMPP Migration milestone][milestone].
+
+Apart from these rather minor issues, the biggest time killer was me trying to convert the users from the old database to the new one. Originally I wanted to use the [PIEFXIS][XEP-0227] module from [ejabberd][], but porting it to [MongooseIM][] would have taken longer than the available time frame and wouldn't export all the data (for example no MUC configurations).
+
+So I ended up writing a [quick & dirty conversion tool for the database dump](https://gist.github.com/aszlig/e05b15e2aac2b33fb781), which in the end did the job.
+
+Apologies for the long downtime to everyone using the service.
+
+Feel free to write comments and suggestions to the [milestone][] and if possible report other problems that might arise in the next few days and weeks.
+
 We're going to move to a new deployment with a [different XMPP server software][MongooseIM] and also switch to [NixOS](https://nixos.org/nixos/) instead of [Debian GNU/Linux](https://www.debian.org/), which is also being deployed using [NixOps][] instead of manually editing configuration files.
 
 Right now the old network is running on a single server with 4 virtual hosts (`headcounter.org`, `aszlig.net`, `noicq.org` and `no-icq.org`). It is still running on [Debian Squeeze LTS](https://wiki.debian.org/LTS) and the configuration is a big mess and hard to maintain.
@@ -6,7 +20,7 @@ Switching to [NixOps][] has the advantage that the deployment is reproducible an
 
 # Current Problems
 
-With the current configuration, a whole bunch of problems eventually arose which make the switch to the new deployment an urgent matter:
+With the previous configuration, a whole bunch of problems eventually arose which made the switch to the new deployment an urgent matter:
 
  * IPv6 problems, we were using a [SixXS](https://www.sixxs.net/) tunnel (disabled on 2015-08-25) and no native IPv6. Having only one IPv6 address has lead to wrong certificates being used for `aszlig.net`, `noicq.org` and `no-icq.org`.
  * Cryptographic ciphers are too weak and there is no support for elliptic curve cryptography. There are already XMPP servers which enforce elliptic curves, one example being [jabber.ccc.de][^1], which hosts quite a lot of accounts out there.
@@ -41,19 +55,7 @@ So, for current users of the service this essentially means that directly after 
 
 Of course, the goal is to bring them back as fast and wherever possible.
 
-# Schedule
 
-**Switching the server software has been done with a _downtime of 6 hours, 44 minutes and 40 seconds_ on September the 1st from 00:00:47 UTC to 06:45:27 UTC.**
-
-A few problems showed up during the deployment, which were the reasons why it took so long. These problems are tracked in the issue tracker under the [XMPP Migration milestone][milestone].
-
-Apart from these rather minor issues, the biggest time killer was me trying to convert the users from the old database to the new one. Originally I wanted to use the [PIEFXIS][XEP-0227] module from [ejabberd][], but porting it to [MongooseIM][] would have taken longer than the available time frame and wouldn't export all the data (for example no MUC configurations).
-
-So I ended up writing a [quick & dirty conversion tool for the database dump](https://gist.github.com/aszlig/e05b15e2aac2b33fb781), which in the end did the job.
-
-Apologies for the long downtime to everyone using the service.
-
-Feel free to write comments and suggestions to the [milestone][] and if possible report other problems that might arise in the next few days and weeks.
 
 [^1]: http://web.jabber.ccc.de/?p=532
 [^2]: https://support.process-one.net/browse/EJAB-1340
