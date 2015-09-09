@@ -28,7 +28,7 @@ With the current configuration the following problems are still around (but shou
 
  * SSL certificates for `aszlig.net`, `noicq.org` and `no-icq.org` are still using 1024bit CA root certificates and need to be updated in par with the already updated `headcounter.org` certificate.
 
- * ICQ transport move to Spectrum
+ * ICQ transport move to Spectrum.
 
 # Pre-switch Problems
 
